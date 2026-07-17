@@ -14,3 +14,8 @@ wheels/
 .claude
 .agents
 
+# local data (raw uploads, extracted text, OCR output) - never commit real documents/PII
+data_store/raw_data/
+data_store/uploads/
+data_store/extracted_data/
+
